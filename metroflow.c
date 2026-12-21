@@ -1,13 +1,13 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#define NODE 16
+#define NODE 17
 
 char station_names[NODE][30] = {
     "Uttara North", "Uttara Center", "Uttara South", "Pallabi",
     "Mirpur 11", "Mirpur 10", "Kazipara", "Shewrapara",
     "Agargaon", "Bijoy Sarani", "Farmgate", "Karwan Bazar",
-    "Shahbagh", "Dhaka University", "Bangladesh Secretariat", "Motijheel"
+    "Shahbagh", "Dhaka University", "Bangladesh Secretariat", "Motijheel", "Kamalapur"
 };
 
 int queue[NODE];
